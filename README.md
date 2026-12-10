@@ -10,7 +10,7 @@ Canadian cities.
 |---|---|
 | `app/src/main/java/com/example/listycity/City.java` | A city with a name and province; sorts alphabetically by name (`Comparable`) |
 | `app/src/main/java/com/example/listycity/CityList.java` | The list model: `add` (rejects duplicates), `getCities` (sorted), `hasCity`, `delete` (throws if the city isn't in the list), `countCities` |
-| `app/src/test/java/com/example/listycity/CityListTest.java` | JUnit tests for adding, finding, deleting and counting cities, including the exception cases |
+| `app/src/test/java/com/example/listycity/CityListTest.java` | 7 JUnit tests: adding, duplicate rejection, sorting, finding, deleting and counting cities, including the exception cases |
 | `MainActivity.java` | The Android entry point |
 
 Every public method in `City` and `CityList` has Javadoc comments.
